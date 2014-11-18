@@ -62,6 +62,10 @@ Running Prodigal
 
 PreProcessing 
 
+> need to update this script
+
+
+***
 
 #### To Do
 * working on threading for improving speed
