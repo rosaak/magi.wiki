@@ -72,5 +72,6 @@ PreProcessing
 
 
 
-
+####Citation 
+* A polyphasic strategy incorporating genomic data for the taxonomic description of novel bacterial species._International Journal of Systematic and Evolutionary Microbiology_ (2014), **64** ,384-391. [DOI: 10.1099/ijs.0.057091-0] . 
  
