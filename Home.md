@@ -1,13 +1,19 @@
 ##Welcome to the magi wiki!
 
-###Main MAGI program
+###MAGI 
+is a set of scripts for whole genome comparison. It requires python3 and few modules.
 
-####Absolute Requirement : 
+####Absolute Requirement :
+should be compatible with python3 
+
 * pandas 
 * numpy
-* biopython all compatabile with python3 
+* biopython 
 
-Other Programs Required to run : 
+####Tips :
+for installing all the modules you can use an Anaconda distribution of python3
+
+####Other Programs Required to run : 
 * Emboss
 * ProteinOrtho [ tested with v4 ]
 * Blastall for running ProteinOrtho
@@ -29,7 +35,7 @@ File name extension should be Absolutely .pep and .nuc
 If you are giving your own .pep and .nuc files be sure that they both have same sequence ids inside
 Other files in the directory will not be considered
 
-####Command Line options
+####Command Line options :
 
     usage: magi.py [-h] -g GENOME_FILES -p PROTEINORTHO_RESULT_FILE -o OUT_PATH [-c {0,1}]
     The main MAGI script.
@@ -41,7 +47,7 @@ Other files in the directory will not be considered
     -o OUT_PATH                      Out put directory path
     -c {0,1}                         calculate agios for core genes (0 for no cores 1 for yes)
 
-#### Using Accessory Scripts 
+#### Using Accessory Scripts :
 
 Running Prodigal
 
@@ -53,6 +59,14 @@ Running Prodigal
     optional arguments:
     -h, --help                         show this help message and exit
     -g GENOME_LIST [GENOME_LIST ...]   path to the genome files
+
+PreProcessing 
+
+
+#### To Do
+* working on threading for improving speed
+
+
 
 
  
