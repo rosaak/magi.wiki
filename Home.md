@@ -35,6 +35,10 @@ File name extension should be Absolutely .pep and .nuc
 If you are giving your own .pep and .nuc files be sure that they both have same sequence ids inside
 Other files in the directory will not be considered
 
+* Output
+
+Output is a csv file containing AGIOS values and number of orthologus pairs between each pair of genomes.
+
 ####Command Line options :
 
     usage: magi.py [-h] -g GENOME_FILES -p PROTEINORTHO_RESULT_FILE -o OUT_PATH [-c {0,1}]
