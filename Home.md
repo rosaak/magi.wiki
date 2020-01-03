@@ -1,25 +1,25 @@
-##Welcome to the magi wiki!
+## Welcome to the magi wiki!
 
-###MAGI 
+### MAGI 
 is a set of scripts for whole genome comparison. It requires python3 and few modules.
 
-####Absolute Requirement :
+#### Absolute Requirement :
 should be compatible with python3 
 
 * pandas 
 * numpy
 * biopython 
 
-####Tips :
+#### Tips :
 for installing all the modules you can use an Anaconda distribution of python3
 
-####Other Programs Required to run : 
+#### Other Programs Required to run : 
 * Emboss
 * ProteinOrtho [ tested with v4 ]
 * Blastall for running ProteinOrtho
 * Prodigal for generating inputs for ProteinOrtho
 
-####Instructions:
+#### Instructions:
 * Inputs
 
 
@@ -39,7 +39,7 @@ Other files in the directory will not be considered
 
 Output is a csv file containing AGIOS values and number of orthologus pairs between each pair of genomes.
 
-####Command Line options :
+#### Command Line options :
 
     usage: magi.py [-h] -g GENOME_FILES -p PROTEINORTHO_RESULT_FILE -o OUT_PATH [-c {0,1}]
     The main MAGI script.
@@ -76,6 +76,6 @@ PreProcessing
 
 
 
-####Citation 
+#### Citation 
 * A polyphasic strategy incorporating genomic data for the taxonomic description of novel bacterial species._International Journal of Systematic and Evolutionary Microbiology_ (2014), **64** ,384-391. [DOI: 10.1099/ijs.0.057091-0] . 
  
